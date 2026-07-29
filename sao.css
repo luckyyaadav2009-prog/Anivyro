@@ -1,0 +1,315 @@
+
+body {
+    background: #07111f;
+    color: #e8f1ff;
+}
+
+
+.sao-hero {
+    min-height: 450px;
+
+    background-image:
+        linear-gradient(
+            rgba(4, 12, 25, 0.35),
+            rgba(4, 12, 25, 0.85)
+        ),
+        url("Resources/sao_crew.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.sao-overlay {
+    width: 100%;
+    min-height: 450px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.sao-hero h1 {
+    font-size: 55px;
+    font-weight: 800;
+
+    text-shadow:
+        0 3px 15px rgba(0, 0, 0, 0.9);
+}
+
+
+.sao-hero p {
+    font-size: 23px;
+    letter-spacing: 4px;
+
+    color: #8fd3ff;
+
+    text-shadow:
+        0 2px 10px rgba(0, 0, 0, 0.9);
+}
+
+
+
+.hero-image {
+    width: 100%;
+    max-height: 450px;
+
+    object-fit: cover;
+
+    transition: 0.4s;
+}
+
+
+.hero-image:hover {
+    transform: scale(1.02);
+}
+
+
+
+.article-image {
+    width: auto;
+    max-height: auto;
+
+    object-fit: none;
+}
+
+
+.character-feature {
+    width: 100%;
+    max-height: 430px;
+
+    object-fit: cover;
+}
+
+
+
+.sao-card {
+    background: #101d30;
+    color: white;
+
+    border: 1px solid rgba(120, 190, 255, 0.18);
+
+    overflow: hidden;
+
+    transition: 0.35s;
+}
+
+
+.sao-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.5) !important;
+}
+
+
+.character-img {
+    height: 300px;
+
+    object-fit: cover;
+}
+
+
+.sao-card h5 {
+    color: #8fd3ff;
+}
+
+
+.info-box {
+    height: 100%;
+
+    padding: 25px;
+
+    background: #0d1a2b;
+
+    border: 1px solid rgba(120, 190, 255, 0.18);
+
+    border-radius: 12px;
+
+    transition: 0.3s;
+}
+
+
+.info-box:hover {
+    transform: translateY(-5px);
+
+    border-color: rgba(120, 190, 255, 0.55);
+}
+
+
+.info-box h4 {
+    color: #8fd3ff;
+}
+
+
+.video-container {
+    position: relative;
+    width: 100%;
+    max-width: 1000px;
+    margin: 25px auto;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.video-container video {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.custom-play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 70px;
+    height: 50px;
+
+    border: none;
+    border-radius: 14px;
+
+    background: #ff0033;
+    color: white;
+
+    font-size: 25px;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transition: 0.2s ease;
+}
+
+.custom-play:hover {
+    transform: translate(-50%, -50%) scale(1.1);
+    background: #e6002e;
+}
+
+.container p {
+    line-height: 1.8;
+}
+
+
+h2,
+h3 {
+    letter-spacing: 0.3px;
+}
+
+
+
+
+.alert-dark {
+    background: #0c1929;
+
+    color: #dcecff;
+
+    border: 1px solid rgba(120, 190, 255, 0.2);
+}
+
+
+
+
+hr {
+    border-color: rgba(255, 255, 255, 0.15);
+}
+
+
+@media (max-width: 768px) {
+
+    .sao-hero,
+    .sao-overlay {
+        min-height: 350px;
+    }
+
+
+    .sao-hero h1 {
+        font-size: 38px;
+    }
+
+
+    .sao-hero p {
+        font-size: 17px;
+        letter-spacing: 2px;
+    }
+
+
+    .character-img {
+        height: 350px;
+    }
+
+}
+.character-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+}
+.character-card {
+    height: 100%;
+    background: #263957;
+    border: 1px solid #3d5578;
+    border-radius: 5px;
+    overflow: hidden;
+    text-align: center;
+}
+
+.character-card .card-body {
+    padding: 15px;
+}
+
+.character-card h4 {
+    color: #63bfff;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.character-card p {
+    color: white;
+    line-height: 1.6;
+}
+
+.info-box {
+    height: 100%;
+    background: #263957;
+    border: 1px solid #3d5578;
+    border-radius: 6px;
+    overflow: hidden;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.info-box:hover {
+    transform: translateY(-5px);
+}
+
+.info-image {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+}
+
+.info-content {
+    padding: 20px;
+}
+
+.info-content h4 {
+    color: #63bfff;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.info-content p {
+    color: white;
+    line-height: 1.6;
+    margin-bottom: 0;
+}

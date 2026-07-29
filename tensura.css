@@ -1,0 +1,370 @@
+body {
+    background: #0d1728;
+    color: #f5f7fa;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+.hero {
+    min-height: 430px;
+
+    background-image:
+        linear-gradient(rgba(5, 15, 30, 0.55),
+            rgba(5, 15, 30, 0.88)),
+        url("Resources/that.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+}
+
+
+.overlay {
+    width: 100%;
+    min-height: 430px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(135deg,
+            rgba(0, 100, 180, 0.18),
+            rgba(10, 20, 45, 0.35));
+}
+
+
+.hero h1 {
+    font-size: 58px;
+    font-weight: 800;
+
+    margin-bottom: 15px;
+
+    text-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.8);
+}
+
+
+
+
+.hero p {
+    font-size: 24px;
+    font-weight: 600;
+
+    color: #35d9ff;
+
+    letter-spacing: 2px;
+
+    text-shadow:
+        0 2px 10px rgba(0, 0, 0, 0.8);
+}
+
+
+
+
+.hero-image {
+    width: 100%;
+    max-width: 480px;
+
+    max-height: 520px;
+
+    object-fit: cover;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.55);
+
+    transition: 0.35s ease;
+}
+
+
+.hero-image:hover {
+    transform: scale(1.02);
+
+    box-shadow:
+        0 20px 50px rgba(0, 170, 255, 0.25);
+}
+
+
+
+.container h1 {
+    color: #ffffff;
+}
+
+
+.container h2,
+.container h3 {
+    color: #ffffff;
+
+    font-weight: 700;
+
+    position: relative;
+}
+
+
+.container h3::after {
+    content: "";
+
+    display: block;
+
+    width: 55px;
+    height: 4px;
+
+    margin-top: 10px;
+
+    border-radius: 10px;
+
+    background: #21c7ff;
+}
+
+
+
+.container p {
+    color: #d7deea;
+
+    font-size: 17px;
+
+    line-height: 1.9;
+}
+
+
+
+
+.lead {
+    color: #e4ebf5 !important;
+
+    font-size: 20px !important;
+
+    line-height: 1.8;
+}
+
+
+
+
+.badge {
+    font-size: 14px;
+
+    padding: 10px 15px;
+
+    margin-right: 6px;
+
+    border-radius: 20px;
+}
+
+
+
+hr {
+    border-color: rgba(255, 255, 255, 0.15);
+
+    opacity: 1;
+}
+
+
+
+.container img:not(.hero-image) {
+    border-radius: 12px;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+
+
+
+.card {
+    background: #17243a;
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+
+    border-radius: 14px;
+
+    overflow: hidden;
+
+    color: white;
+
+    transition: 0.3s ease;
+}
+
+
+.card:hover {
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 15px 35px rgba(0, 180, 255, 0.18);
+}
+
+
+
+
+.card-img-top {
+    height: 240px;
+
+    object-fit: cover;
+}
+
+
+
+.card-body h5 {
+    color: #ffffff;
+
+    font-weight: 700;
+}
+
+
+.card-body p {
+    color: #cbd5e1;
+
+    line-height: 1.6;
+
+    font-size: 15px;
+}
+
+
+
+.alert-dark {
+    background: linear-gradient(135deg,
+            #142d46,
+            #102238);
+
+    border: 1px solid rgba(0, 200, 255, 0.25);
+
+    color: #ffffff;
+
+    border-radius: 15px;
+
+    padding: 30px;
+}
+
+
+.alert-dark h4 {
+    color: #35d9ff;
+
+    font-weight: 600;
+}
+
+
+
+.ratio {
+    border-radius: 15px;
+
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.5);
+}
+
+
+
+.card .btn {
+    border-radius: 20px;
+
+    padding: 8px 20px;
+
+    font-weight: 600;
+}
+
+
+
+.btn-dark {
+    background: #111827;
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+
+.btn-dark:hover {
+    background: #087ea4;
+
+    border-color: #087ea4;
+}
+
+
+
+.navbar {
+    background: #0b0f17 !important;
+}
+
+
+.navbar-brand {
+    letter-spacing: 1px;
+}
+
+
+.nav-link {
+    font-weight: 600;
+
+    transition: 0.2s ease;
+}
+
+
+.nav-link:hover {
+    color: #21c7ff !important;
+}
+
+
+
+@media (max-width: 768px) {
+
+    .hero {
+        min-height: 350px;
+    }
+
+    .overlay {
+        min-height: 350px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero p {
+        font-size: 18px;
+    }
+
+    .container p {
+        font-size: 16px;
+    }
+
+    .hero-image {
+        max-width: 90%;
+        margin-bottom: 30px;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .card-img-top {
+        height: 210px;
+    }
+
+}
+
+.video-container {
+    width: 100%;
+    max-width: 1000px;
+    margin: 25px auto 0;
+    border-radius: 15px;
+    background: #000;
+}
+
+.video-container video {
+    display: block;
+    width: 100%;
+    max-height: 550px;
+    object-fit: contain;
+}
